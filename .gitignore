@@ -1,3 +1,5 @@
 __pycache__
 *.sw?
 *.egg-info
+*.idea
+*build

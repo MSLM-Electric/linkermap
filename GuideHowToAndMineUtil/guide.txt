@@ -1,0 +1,18 @@
+linkermap --sort=size- -s output_os.map >> output_bootf2.txt
+
+or
+
+linkermap --sort=size- -s output_os.map
+
+
+exploring:
+linkermap -s .fastcode -s .itcm output_boot_compressed_httppages.map >> output_bootf7_compressedpages.txt   (good!)
+
+using util:
+linkermapprint
+	result:
+	just prints new file of linker map
+
+linkermapprint "-v --sort=size-" bootf4
+	result:
+	prints the bootf4.txt file analyzed from .map file by specifying flag "-v --sort=size-" for linkermap script
